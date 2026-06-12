@@ -1,0 +1,132 @@
+/* ============================================================
+   AgroHerói — Cultive o Futuro | styles.css
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --green-dark:   #1b5e20;
+  --green-mid:    #388e3c;
+  --green-light:  #a5d6a7;
+  --earth:        #795548;
+  --sky:          #e3f2fd;
+  --yellow:       #f9a825;
+  --white:        #ffffff;
+  --text-dark:    #1a1a1a;
+  --shadow:       rgba(0, 0, 0, 0.18);
+}
+
+html, body {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(160deg, #e8f5e9 0%, #c8e6c9 40%, #a5d6a7 100%);
+  font-family: 'Nunito', sans-serif;
+  color: var(--text-dark);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 0 32px;
+}
+
+/* ── WRAPPER ── */
+#game-wrapper {
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+}
+
+/* ── HEADER ── */
+#game-header {
+  width: 100%;
+  text-align: center;
+  padding: 28px 20px 14px;
+  background: linear-gradient(135deg, var(--green-dark) 0%, var(--green-mid) 100%);
+  border-radius: 0 0 28px 28px;
+  box-shadow: 0 6px 24px var(--shadow);
+  color: var(--white);
+}
+
+#game-header h1 {
+  font-size: clamp(1.6rem, 4vw, 2.6rem);
+  font-weight: 900;
+  letter-spacing: 0.5px;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+#game-header h1 span {
+  font-weight: 400;
+  font-size: 0.75em;
+  opacity: 0.9;
+}
+
+#game-header .subtitle {
+  margin-top: 6px;
+  font-size: clamp(0.8rem, 2vw, 1rem);
+  opacity: 0.88;
+  font-weight: 400;
+}
+
+/* ── CANVAS CONTAINER ── */
+#canvas-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  margin-top: 18px;
+  padding: 0 12px;
+}
+
+#canvas-container canvas {
+  border-radius: 20px;
+  box-shadow: 0 8px 32px var(--shadow);
+  display: block;
+  max-width: 100%;
+  cursor: pointer;
+}
+
+/* ── FOOTER ── */
+#game-footer {
+  width: 100%;
+  margin-top: 20px;
+  padding: 16px 24px;
+  background: linear-gradient(135deg, var(--green-dark) 0%, var(--earth) 100%);
+  border-radius: 20px;
+  color: var(--white);
+  text-align: center;
+  font-size: clamp(0.75rem, 1.8vw, 0.95rem);
+  line-height: 1.7;
+  box-shadow: 0 4px 18px var(--shadow);
+  max-width: 860px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#game-footer p + p {
+  margin-top: 6px;
+}
+
+#game-footer strong {
+  color: #ffeb3b;
+}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #e8f5e9; }
+::-webkit-scrollbar-thumb { background: var(--green-mid); border-radius: 4px; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 600px) {
+  #game-header { padding: 20px 12px 12px; border-radius: 0 0 18px 18px; }
+  #canvas-container { padding: 0 6px; }
+  #game-footer { border-radius: 14px; padding: 14px 14px; }
+}
